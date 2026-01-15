@@ -4,9 +4,7 @@ Simple interactive tool to convert HEX color codes to RGB565 format for Nextion 
 
 ## Usage
 
-```powershell
-.\hex2rgb565.ps1
-```
+Right-click `hex2rgb565.ps1` and select "Run with PowerShell".
 
 Type 6 hex characters to convert. Press `ENTER` on empty line to copy last result. Press `ESC` to exit.
 
@@ -27,9 +25,7 @@ Nextion ekranlar için HEX to RGB565 dönüştürücü.
 
 ## Kullanım
 
-```powershell
-.\hex2rgb565.ps1
-```
+`hex2rgb565.ps1` dosyasına sağ tıklayıp "PowerShell ile Çalıştır" seçin.
 
 6 hex karakter yazarak dönüşüm yap. Boş satırda `ENTER` ile son sonucu kopyala. `ESC` ile çık.
 
